@@ -8,7 +8,9 @@ En la práctica hemos recogido datasets con la lista de las mejores películas d
 
 Esta wiki contiene las claves de la creación de las spiders que hemos creado, estas claves son:
  - Uso de Pipperline
- - Uso
+ - Cambio de userAgent
+ - Tiempo de peticiones
+ - Uso de Reglas
 
 
 
