@@ -44,3 +44,10 @@ Esta es una plantilla donde para cada spider se ha de rellenar los campos en el 
         `self.exporter.fields_to_export = [**'titulo' , 'tituloOriginal' , 'anyo' , 'pais' , 'duraccion' , 'presupuesto' , `**
         **`'genero' , 'estudio' , 'distribuidora' , 'ranking' , 'listas'**]`
         `self.exporter.start_exporting()`
+
+Para que esto funcione se ha de poner en el archivo settings la etiqueta de la regla
+
+`ITEM_PIPELINES = {`
+    `'cartelera.pipelines.CarteleraPipeline': 300,`
+`}`
+
